@@ -1,0 +1,4 @@
+LIBRARY mod_options
+EXPORTS
+  InstallHooks
+  ModOptionsStart

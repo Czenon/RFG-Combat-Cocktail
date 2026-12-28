@@ -1,0 +1,9 @@
+LIBRARY dinput8
+EXPORTS
+  DirectInput8Create=My_DirectInput8Create@20
+  DllCanUnloadNow=My_DllCanUnloadNow@0 PRIVATE
+  DllGetClassObject=My_DllGetClassObject@12 PRIVATE
+  InstallHooks
+  SlowMotionHold
+
+  DismembermentReload

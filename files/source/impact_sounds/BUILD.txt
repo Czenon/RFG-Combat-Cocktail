@@ -1,0 +1,4 @@
+Build (32-bit), using the Zig compiler:
+zig cc -target x86-windows-gnu -D_WIN32_WINNT=0x0A00 -mcpu=pentium4 -O2 -fno-sanitize=all -fno-strict-aliasing -shared -s -o impact_sounds.dll impact_sounds.c impact_sounds.def -lole32 -luser32
+
+dr_flac.h and dr_mp3.h by David Reid (public domain / MIT-0), https://github.com/mackron/dr_libs

@@ -1,0 +1,3 @@
+Build (32-bit), using the Zig compiler:
+zig cc -target x86-windows-gnu -D_WIN32_WINNT=0x0A00 -mcpu=pentium4 -O2 -fno-sanitize=all -fno-strict-aliasing -shared -s -o first_person.dll first_person.c first_person.def -luser32
+
